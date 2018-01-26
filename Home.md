@@ -1,10 +1,12 @@
 Welcome to the ICP_2_ASSIGNMENT wiki!
 
 Name: Venkata Bhavesh Reddy Polareddy
+
 ClassID: 28
+
 LabId: 7-1
 
-Source Code link:https://github.com/vp5dt/ICP_2_ASSIGNMENT/blob/master/index.html 
+**Source Code link:** https://github.com/vp5dt/ICP_2_ASSIGNMENT/blob/master/index.html 
 
 1.Created a HTML Page with the combination of **HTML+CSS+ANGULARJS** which takes STATE code and Name of city as input.
 
